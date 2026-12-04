@@ -7,6 +7,11 @@ const nextConfig: NextConfig = {
     // (elles y sont déjà compressées).
     unoptimized: true,
   },
+  experimental: {
+    // Hostinger bloque les connexions locales (TCP loopback) utilisées par défaut par Turbopack
+    // pour exécuter PostCSS/Tailwind dans des processus enfants : on passe par des worker threads.
+    turbopackPluginRuntimeStrategy: "workerThreads",
+  },
   cacheComponents: true,
   partialPrefetching: true,
   turbopack: {
