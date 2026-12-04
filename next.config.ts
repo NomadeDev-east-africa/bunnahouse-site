@@ -1,7 +1,12 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  images: {
+    // Comme pour SolarGen : l'optimiseur d'images de Next.js (/_next/image) n'est pas fiable
+    // sur l'hébergement Node de Hostinger. Les images sont servies telles quelles depuis /public
+    // (elles y sont déjà compressées).
+    unoptimized: true,
+  },
   cacheComponents: true,
   partialPrefetching: true,
   turbopack: {
