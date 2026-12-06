@@ -61,7 +61,7 @@ export function VeniseMosaic() {
             <m.div style={{ scale: imgScale }} className="absolute inset-0">
               <Image
                 src="/images/maisons/venise-salle-3.jpg"
-                alt="Salle de Bunna House Venise : tables, jardinières et suspensions végétales"
+                alt="Salle de Bunna House Venise : tables, jardinières et suspensions végétales"
                 fill
                 sizes="100vw"
                 className="object-cover"

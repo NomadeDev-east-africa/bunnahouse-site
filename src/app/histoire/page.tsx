@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 };
 
 const PILLARS = [
-  { title: "Le café", text: "Sourcé en direct auprès de fermes éthiopiennes, torréfié dans notre atelier de Djibouti." },
+  { title: "Le café", text: "Sélectionné en direct auprès de fermes éthiopiennes, torréfié dans notre atelier de Djibouti." },
   { title: "La boulangerie", text: "Un fournil d'inspiration française, des produits faits maison chaque matin." },
   { title: "La cuisine", text: "Du petit-déjeuner au dîner, une carte simple et généreuse." },
   { title: "Les gens", text: "Des équipes formées avec soin, et des maisons pensées pour se retrouver." },
@@ -21,7 +21,7 @@ export default function HistoirePage() {
       <PageHero
         eyebrow="Depuis 2013"
         title={"Une maison,\npuis six."}
-        intro="Bunna veut dire « café » en amharique. Tout a commencé en 2013 avec une première maison à Djibouti."
+        intro="Bunna veut dire « café » en amharique. Tout a commencé en 2013 avec une première maison à Djibouti."
         image="/images/salle.jpg"
         imageAlt="Salle Bunna House avec baristas au comptoir"
       />
@@ -35,7 +35,7 @@ export default function HistoirePage() {
         </div>
         <Reveal className="space-y-6 text-lg leading-relaxed text-cream/75 md:col-span-5 md:col-start-8 md:pt-4">
           <p>
-            En 2013, Bunna House ouvre sa première maison à Djibouti avec une idée simple : servir un
+            En 2013, Bunna House ouvre sa première maison à Djibouti avec une idée simple : servir un
             café d&apos;exception, venu des terres où il est né, accompagné de pains et de viennoiseries
             faits sur place.
           </p>

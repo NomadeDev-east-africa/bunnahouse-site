@@ -118,7 +118,7 @@ function CoffeeLabel({ product }: { product: Product }) {
       transition={{ duration: duration.reveal, ease: ease.brew }}
     >
       <div className="flex items-center justify-between">
-        <span className="eyebrow text-gold">Single origin</span>
+        <span className="eyebrow text-gold">Pure origine</span>
         <span className="eyebrow text-latte">Arabica</span>
       </div>
       <div>

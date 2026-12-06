@@ -22,7 +22,7 @@ const manrope = Manrope({
 
 export const metadata: Metadata = {
   title: {
-    default: "Bunna House — Café de spécialité & Boulangerie à Djibouti",
+    default: "Bunna House — Café de spécialité & boulangerie à Djibouti",
     template: "%s · Bunna House",
   },
   description:

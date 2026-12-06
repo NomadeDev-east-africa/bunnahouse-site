@@ -8,7 +8,7 @@ import { CuisineReel } from "@/components/home/CuisineReel";
 
 export const metadata: Metadata = {
   title: "La cuisine",
-  description: "Burgers, pâtes, salades, plats à partager : la cuisine Bunna House, du déjeuner au dîner.",
+  description: "Burgers, pâtes, salades, plats à partager : la cuisine Bunna House, du déjeuner au dîner.",
 };
 
 export default async function CuisinePage() {
@@ -22,7 +22,7 @@ export default async function CuisinePage() {
         title={"Du déjeuner\nau dîner."}
         intro="Plats généreux, salades fraîches et assiettes à partager, servis dans toutes nos maisons."
         image="/images/cuisine/table-plats.jpg"
-        imageAlt="Table garnie de plats Bunna House : burger, spaghetti, crevettes, bœuf sauté"
+        imageAlt="Table garnie de plats Bunna House : burger, spaghetti, crevettes, bœuf sauté"
       />
 
       <CuisineReel dishes={dishes} eyebrow="En cuisine" title={"Des assiettes\ngénéreuses."} cta={false} />
@@ -30,7 +30,7 @@ export default async function CuisinePage() {
       <section className="mx-auto grid max-w-[1440px] gap-6 px-6 md:grid-cols-12 md:px-10">
         <RevealImage
           src="/images/cuisine/table-plats-2.jpg"
-          alt="Tablée de plats Bunna House : spaghetti, ailes de poulet, burger, crevettes et bœuf sauté"
+          alt="Table garnie de plats Bunna House : spaghetti, ailes de poulet, burger, crevettes et bœuf sauté"
           sizes="(min-width: 768px) 60vw, 100vw"
           className="aspect-[2/1] rounded-sm md:col-span-8"
         />
@@ -41,7 +41,7 @@ export default async function CuisinePage() {
           className="aspect-[4/3] rounded-sm md:col-span-4 md:aspect-auto"
         />
         <Reveal className="flex flex-col justify-center md:col-span-4">
-          <p className="font-display text-3xl leading-tight md:text-4xl">À partager à plusieurs, ou à savourer seul entre deux cafés.</p>
+          <p className="font-display text-3xl leading-tight md:text-4xl">À partager, ou à savourer seul entre deux cafés.</p>
         </Reveal>
         <RevealImage
           src="/images/cuisine/table-plats-3.jpg"
@@ -57,7 +57,8 @@ export default async function CuisinePage() {
             <SplitTitle as="h2" text={course} className="font-display text-[clamp(2.2rem,4.5vw,3.8rem)] font-light leading-none" />
             <Reveal>
               <p className="text-sm text-latte">
-                {dishes.filter((d) => d.course === course).length} plats
+                {dishes.filter((d) => d.course === course).length}{" "}
+                {dishes.filter((d) => d.course === course).length > 1 ? "plats" : "plat"}
               </p>
             </Reveal>
           </div>

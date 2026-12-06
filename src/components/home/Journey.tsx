@@ -10,13 +10,13 @@ const STEPS = [
   {
     n: "01",
     title: "Cultivé",
-    text: "Sur les hauts plateaux d'Éthiopie, entre 1 500 et 2 200 mètres, auprès de fermes avec qui nous travaillons en direct.",
+    text: "Sur les hauts plateaux d'Éthiopie, entre 1 500 et 2 200 mètres, auprès de fermes avec lesquelles nous travaillons en direct.",
     Art: ArtBranch,
   },
   {
     n: "02",
     title: "Récolté",
-    text: "Cerises cueillies à maturité, puis travaillées en nature, lavé ou anaérobie selon le profil recherché.",
+    text: "Cerises cueillies à maturité, puis travaillées en procédé nature, lavé ou anaérobie, selon le profil recherché.",
     Art: ArtBasket,
   },
   {

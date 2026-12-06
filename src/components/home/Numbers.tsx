@@ -4,7 +4,7 @@ const STATS = [
   { value: 2013, label: "Année d'ouverture de la première maison", format: false },
   { value: 6, label: "Maisons à Djibouti" },
   { value: 13, label: "Origines torréfiées" },
-  { value: 100, label: "Arabica", suffix: " %" },
+  { value: 100, label: "Arabica", suffix: " %" },
 ];
 
 /* Pattern 7 — compteurs */

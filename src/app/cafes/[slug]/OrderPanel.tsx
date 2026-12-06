@@ -49,7 +49,7 @@ export function OrderPanel({ product, weights }: { product: Product; weights: We
                 exit={{ y: "-100%", opacity: 0 }}
                 transition={{ duration: duration.base, ease: ease.brew }}
               >
-                {total ? fdj(total) : "Sur devis"}
+                {total ? fdj(total) : "Prix sur demande"}
               </m.p>
             </AnimatePresence>
           </div>

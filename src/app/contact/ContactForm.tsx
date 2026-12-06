@@ -24,7 +24,7 @@ export function ContactForm() {
           className="border-t border-gold pt-10"
         >
           <p className="font-display text-4xl">Merci.</p>
-          <p className="mt-4 text-cream/70">Votre message est bien parti. Nous revenons vers vous très vite.</p>
+          <p className="mt-4 text-cream/70">Votre message est bien parti. Nous vous répondons très vite.</p>
         </m.div>
       ) : (
         <m.form

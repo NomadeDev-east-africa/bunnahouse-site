@@ -8,13 +8,13 @@ import { Reveal, RevealItem, SplitTitle, Stagger } from "@/components/motion/pri
 
 export const metadata: Metadata = {
   title: "Nos cafés",
-  description: "Cafés de spécialité éthiopiens torréfiés à Djibouti : Guji, Sidamo, Yirgacheffe, Harrar, Kafa.",
+  description: "Cafés de spécialité éthiopiens torréfiés à Djibouti : Guji, Sidamo, Yirgacheffe, Harrar, Kafa.",
 };
 
 const FACTORS = [
   { title: "L'origine", text: "Le terroir, l'altitude et la variété donnent à chaque café sa signature aromatique." },
-  { title: "Le procédé", text: "Nature, lavé ou anaérobie : la façon de traiter la cerise transforme la tasse." },
-  { title: "La torréfaction", text: "Nous ajustons chaque profil pour révéler l'origine plutôt que la masquer." },
+  { title: "Le procédé", text: "Nature, lavé ou anaérobie : la façon de traiter la cerise transforme la tasse." },
+  { title: "La torréfaction", text: "Nous ajustons chaque profil pour révéler l'origine plutôt que de la masquer." },
 ];
 
 export default async function CafesPage() {

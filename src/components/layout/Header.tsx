@@ -14,7 +14,7 @@ const NAV = [
   { href: "/boulangerie", label: "Boulangerie" },
   { href: "/cuisine", label: "Cuisine" },
   { href: "/maisons", label: "Nos maisons" },
-  { href: "/histoire", label: "Histoire" },
+  { href: "/histoire", label: "Notre histoire" },
   { href: "/contact", label: "Contact" },
 ];
 

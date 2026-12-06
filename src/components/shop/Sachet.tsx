@@ -62,7 +62,7 @@ function FrontPrint({ product }: { product: Product }) {
           </span>
         )}
         <span className="font-sans" style={{ fontSize: "2.6cqw" }}>
-          100 % Arabica
+          100 % arabica
         </span>
       </div>
     </>
@@ -77,7 +77,7 @@ function BackPrint({ product }: { product: Product }) {
       className="absolute left-[30%] right-[13%] top-[38%] bottom-[31%] flex flex-col items-center justify-center text-center text-gold"
     >
       <span className="font-sans font-bold uppercase tracking-[0.08em]" style={{ fontSize: "3.4cqw" }}>
-        Single origin
+        Pure origine
       </span>
       <span className="mt-[1.5cqw] font-sans font-extrabold uppercase leading-none" style={{ fontSize: "7cqw" }}>
         {product.name}

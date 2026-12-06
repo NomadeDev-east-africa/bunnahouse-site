@@ -19,7 +19,7 @@ export async function Bakery() {
           />
           <Reveal>
             <p className="mt-8 max-w-md leading-relaxed text-cream/70">
-              Baguettes, pains au levain, croissants pur beurre et pâtisseries fines : notre fournil
+              Baguettes, pains au levain, croissants pur beurre et pâtisseries fines : notre fournil
               travaille avant l&apos;aube pour que tout soit prêt à l&apos;ouverture.
             </p>
             <Link
@@ -41,7 +41,7 @@ export async function Bakery() {
           <Steam className="absolute -bottom-16 -left-6 hidden w-[42%] md:block" amplitude={50}>
             <RevealImage
               src="/images/studio/trio-choux.jpg"
-              alt="Trio de choux garnis : vanille, fraise et chocolat"
+              alt="Trio de choux garnis : vanille, fraise et chocolat"
               sizes="25vw"
               className="aspect-[3/4] w-full rounded-sm shadow-2xl shadow-black/60 ring-8 ring-espresso"
             />

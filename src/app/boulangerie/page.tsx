@@ -13,19 +13,19 @@ export const metadata: Metadata = {
 const FAMILIES = [
   {
     title: "Boulangerie",
-    text: "Baguettes, pains au levain, multicéréales : des pains à la croûte franche et à la mie alvéolée.",
+    text: "Baguettes, pains au levain, multicéréales : des pains à la croûte franche et à la mie alvéolée.",
     image: "/images/boulangerie.jpg",
     alt: "Pains au levain, baguettes et brioches sur un comptoir en bois",
   },
   {
     title: "Viennoiserie",
-    text: "Croissants, pains au chocolat, pains aux raisins, torsadés : feuilletage travaillé à la main.",
+    text: "Croissants, pains au chocolat, pains aux raisins, torsades : feuilletage travaillé à la main.",
     image: "/images/viennoiserie-comptoir.jpg",
     alt: "Croissants et pains au chocolat sur un comptoir en marbre, avec une tasse Bunna House",
   },
   {
     title: "Pâtisserie",
-    text: "Tartelettes aux fruits, entremets chocolat, millefeuilles : la pâtisserie française, version Bunna.",
+    text: "Tartelettes aux fruits, entremets chocolat, millefeuilles : la pâtisserie française, version Bunna.",
     image: "/images/studio/dome-fraise.jpg",
     alt: "Dôme à la fraise sur une assiette blanche",
   },
@@ -41,7 +41,7 @@ export default async function BoulangeriePage() {
         title={"Le fournil,\navant l'aube."}
         intro="Chaque matin, nos boulangers façonnent pains, viennoiseries et pâtisseries pour nos six maisons."
         image="/images/maison.jpg"
-        imageAlt="Le fournil Bunna House : pains, croissants et pâtisseries en vitrine"
+        imageAlt="Le fournil Bunna House : pains, croissants et pâtisseries en vitrine"
       />
 
       <section className="mx-auto max-w-[1440px] space-y-28 px-6 py-28 md:space-y-40 md:px-10 md:py-40">

@@ -38,7 +38,7 @@ export default async function CoffeePage(props: PageProps<"/cafes/[slug]">) {
     { k: "Origine", v: coffee.origin },
     { k: "Procédé", v: coffee.process },
     { k: "Torréfaction", v: coffee.roast },
-    { k: "Espèce", v: "100 % Arabica" },
+    { k: "Espèce", v: "100 % arabica" },
   ].filter((f) => f.v);
 
   return (
@@ -59,7 +59,7 @@ export default async function CoffeePage(props: PageProps<"/cafes/[slug]">) {
 
           <div className="md:col-span-5 md:col-start-8 md:pt-16">
             <Reveal>
-              <p className="eyebrow text-gold">Café de spécialité · Single origin</p>
+              <p className="eyebrow text-gold">Café de spécialité · Pure origine</p>
             </Reveal>
             <SplitTitle
               as="h1"

@@ -9,7 +9,7 @@ import { WhatsAppIcon } from "@/components/layout/WhatsAppIcon";
 
 export const metadata: Metadata = {
   title: "Nos maisons",
-  description: "Les maisons Bunna House à Djibouti : café, boulangerie et restaurant.",
+  description: "Les maisons Bunna House à Djibouti : café, boulangerie et restaurant.",
 };
 
 export default async function MaisonsPage() {
@@ -21,7 +21,7 @@ export default async function MaisonsPage() {
       <PageHero
         eyebrow="Nos maisons à Djibouti"
         title={"Venez nous\nrendre visite."}
-        intro="Café, boulangerie et restaurant : chaque maison Bunna House vous accueille du petit-déjeuner au dîner."
+        intro="Café, boulangerie et restaurant : chaque maison Bunna House vous accueille du petit-déjeuner au dîner."
         image={first.cover}
         imageAlt={`${first.name}, façade illuminée la nuit`}
       />
@@ -103,7 +103,7 @@ export default async function MaisonsPage() {
       <section className="border-t border-cream/10">
         <div className="mx-auto flex max-w-[1440px] flex-col items-start justify-between gap-8 px-6 py-20 md:flex-row md:items-center md:px-10">
           <p className="max-w-xl font-display text-3xl leading-tight">
-            Une question sur une maison, une réservation de groupe ?
+            Une question sur une maison, une réservation de groupe ?
           </p>
           <Link
             href="/contact"

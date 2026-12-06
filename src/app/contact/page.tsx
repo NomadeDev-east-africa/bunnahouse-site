@@ -6,7 +6,7 @@ import { WhatsAppIcon } from "@/components/layout/WhatsAppIcon";
 
 export const metadata: Metadata = {
   title: "Contact",
-  description: "Contactez Bunna House : commandes, événements, partenariats.",
+  description: "Contactez Bunna House : commandes, événements, partenariats.",
 };
 
 export default function ContactPage() {
@@ -24,7 +24,7 @@ export default function ContactPage() {
         />
         <Reveal delay={0.3} className="mt-10 space-y-8 text-cream/75">
           <p className="max-w-sm leading-relaxed">
-            Une commande, un événement, un partenariat ? Écrivez-nous, nous répondons sous un jour ouvré.
+            Une commande, un événement, un partenariat ? Écrivez-nous, nous répondons sous un jour ouvré.
           </p>
           <a
             href={whatsappLink("Bonjour Bunna House, ")}
@@ -36,14 +36,14 @@ export default function ContactPage() {
               <WhatsAppIcon className="size-6" />
             </span>
             <span>
-              <span className="block font-semibold text-cream">Le plus rapide : WhatsApp</span>
+              <span className="block font-semibold text-cream">Le plus rapide : WhatsApp</span>
               <span className="text-sm text-cream/70">{WHATSAPP_DISPLAY}</span>
             </span>
           </a>
           <dl className="space-y-6">
             <div>
               <dt className="eyebrow text-latte">Horaires du service client</dt>
-              <dd className="mt-2">Du lundi au vendredi, 9 h – 18 h</dd>
+              <dd className="mt-2">Du lundi au vendredi, 9 h – 18 h</dd>
             </div>
             {/* TODO client : adresses des 6 maisons, téléphone / WhatsApp, carte */}
           </dl>

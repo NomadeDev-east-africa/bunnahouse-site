@@ -32,7 +32,7 @@ export const products: Product[] = [
     sachet: { front: "/images/sachets/sachet-sidamo-front.png", back: "/images/sachets/sachet-sidamo-back.png" },
     origin: "Sidamo, Éthiopie",
     notes: ["Fraise", "Prune", "Citron jaune", "Cacao"],
-    description: "Cultivé entre 1 500 et 2 200 m d'altitude, dans la province de Sidamo.",
+    description: "Cultivé entre 1 500 et 2 200 m d'altitude, dans la province de Sidamo.",
   },
   {
     id: "c3",
@@ -107,7 +107,7 @@ export const products: Product[] = [
   {
     id: "v4",
     slug: "torsade",
-    name: "Torsadé",
+    name: "Torsade",
     category: "viennoiserie",
     price: 300,
     image: "/images/studio/torsade.jpg",
@@ -118,7 +118,7 @@ export const origins: Origin[] = [
   { name: "Shakisso", region: "Éthiopie", ethiopian: true },
   { name: "Aricha", region: "Éthiopie", ethiopian: true },
   { name: "Hambella", region: "Éthiopie", ethiopian: true },
-  { name: "Moka Harrar « Wild Horse »", region: "Éthiopie", ethiopian: true },
+  { name: "Moka Harrar « Wild Horse »", region: "Éthiopie", ethiopian: true },
   { name: "Kenya AA", region: "Kenya", ethiopian: false },
   { name: "Skybury", region: "Australie", ethiopian: false },
   { name: "Cerrado", region: "Brésil", ethiopian: false },

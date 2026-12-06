@@ -20,8 +20,8 @@ export async function CoffeeShowcase() {
         </div>
         <Reveal className="max-w-sm">
           <p className="leading-relaxed text-cream/70">
-            Des arabicas éthiopiens choisis pour leur caractère : agrumes de Guji, fruits rouges de
-            Sidamo, notes florales de Yirgacheffe.
+            Des arabicas éthiopiens choisis pour leur caractère : agrumes et notes florales de Guji, fruits rouges de
+            Sidamo, notes vineuses de Yirgacheffe.
           </p>
           <Link href="/cafes" className="group mt-6 inline-flex items-center gap-3 text-sm font-semibold text-gold">
             Toute la boutique
