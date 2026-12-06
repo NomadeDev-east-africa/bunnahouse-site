@@ -3,7 +3,8 @@
 import { useRef } from "react";
 import Image from "next/image";
 import * as m from "motion/react-m";
-import { useReducedMotion, useScroll, useTransform } from "motion/react";
+import { useScroll, useTransform } from "motion/react";
+import { useReducedMotion } from "@/lib/reduced-motion";
 
 /* Galerie qui glisse horizontalement au fil du scroll vertical */
 export function BranchGallery({ images }: { images: { src: string; alt: string }[] }) {

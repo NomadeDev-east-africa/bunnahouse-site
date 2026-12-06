@@ -2,7 +2,8 @@
 
 import { ViewTransition, useState } from "react";
 import * as m from "motion/react-m";
-import { useMotionValue, useReducedMotion, useSpring, useTransform, animate } from "motion/react";
+import { useMotionValue, useSpring, useTransform, animate } from "motion/react";
+import { useReducedMotion } from "@/lib/reduced-motion";
 import type { Product } from "@/lib/catalog";
 import { Sachet } from "@/components/shop/Sachet";
 

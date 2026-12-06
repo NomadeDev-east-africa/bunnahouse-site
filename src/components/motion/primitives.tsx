@@ -6,10 +6,10 @@ import * as m from "motion/react-m";
 import {
   animate,
   useInView,
-  useReducedMotion,
   useScroll,
   useTransform,
 } from "motion/react";
+import { useReducedMotion } from "@/lib/reduced-motion";
 import {
   distance,
   duration,

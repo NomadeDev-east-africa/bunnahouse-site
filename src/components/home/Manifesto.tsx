@@ -2,7 +2,8 @@
 
 import { useRef } from "react";
 import * as m from "motion/react-m";
-import { useReducedMotion, useScroll, useTransform, type MotionValue } from "motion/react";
+import { useScroll, useTransform, type MotionValue } from "motion/react";
+import { useReducedMotion } from "@/lib/reduced-motion";
 import { Reveal } from "@/components/motion/primitives";
 
 const TEXT =

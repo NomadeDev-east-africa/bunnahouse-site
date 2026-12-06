@@ -9,6 +9,8 @@ import { CuisineReel } from "@/components/home/CuisineReel";
 import { getDishes } from "@/lib/catalog";
 import { Rendezvous } from "@/components/home/Rendezvous";
 import { Marquee } from "@/components/motion/primitives";
+import { Testimonials } from "@/components/home/Testimonials";
+import { Clients } from "@/components/home/Clients";
 
 export default async function Home() {
   return (
@@ -31,6 +33,8 @@ export default async function Home() {
       <Bakery />
       <CuisineReel dishes={(await getDishes()).slice(0, 7)} />
       <Numbers />
+      <Testimonials />
+      <Clients />
       <VeniseMosaic />
     </>
   );

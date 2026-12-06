@@ -4,7 +4,8 @@ import { useRef } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import * as m from "motion/react-m";
-import { useReducedMotion, useScroll, useTransform } from "motion/react";
+import { useScroll, useTransform } from "motion/react";
+import { useReducedMotion } from "@/lib/reduced-motion";
 import { SplitTitle } from "@/components/motion/primitives";
 import { distance, duration, ease } from "@/lib/motion";
 

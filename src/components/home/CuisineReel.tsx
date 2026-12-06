@@ -4,7 +4,8 @@ import { useRef } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import * as m from "motion/react-m";
-import { useReducedMotion, useScroll, useSpring, useTransform, type MotionValue } from "motion/react";
+import { useScroll, useSpring, useTransform, type MotionValue } from "motion/react";
+import { useReducedMotion } from "@/lib/reduced-motion";
 import { SplitTitle } from "@/components/motion/primitives";
 import type { Dish } from "@/lib/catalog";
 
@@ -28,7 +29,7 @@ export function CuisineReel({ dishes, eyebrow = "La cuisine", title = "Du déjeu
 
   if (reduce) {
     return (
-      <section className="mx-auto max-w-[1440px] px-6 py-28 md:px-10">
+      <section ref={ref} className="mx-auto max-w-[1440px] px-6 py-28 md:px-10">
         <Header eyebrow={eyebrow} title={title} cta={cta} />
         <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {dishes.map((d) => (

@@ -4,7 +4,8 @@ import { useRef, useSyncExternalStore } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import * as m from "motion/react-m";
-import { useReducedMotion, useScroll, useSpring, useTransform, type MotionValue } from "motion/react";
+import { useScroll, useSpring, useTransform, type MotionValue } from "motion/react";
+import { useReducedMotion } from "@/lib/reduced-motion";
 
 /* Les photos qui viennent entourer la salle. Positions en % de la scène (grille 4 × 3). */
 const TILES = [
@@ -43,7 +44,7 @@ export function VeniseMosaic() {
   const introOpacity = useTransform(p, [0, 0.18], [1, 0]);
   const shade = useTransform(p, [0.5, 0.75], [0.15, 0.55]);
 
-  if (reduce) return <Static />;
+  if (reduce) return <Static ref={ref} />;
 
   return (
     <section ref={ref} className="relative h-[300vh] bg-espresso">
@@ -108,9 +109,9 @@ function Tile({ tile, index, progress }: { tile: (typeof TILES)[number]; index: 
   );
 }
 
-function Static() {
+function Static({ ref }: { ref: React.Ref<HTMLDivElement> }) {
   return (
-    <section className="mx-auto max-w-[1440px] px-6 py-28 md:px-10">
+    <section ref={ref} className="mx-auto max-w-[1440px] px-6 py-28 md:px-10">
       <p className="eyebrow text-gold">Nos maisons</p>
       <p className="mt-4 font-display text-5xl font-light">Le bon café rassemble.</p>
       <div className="mt-10 grid grid-cols-2 gap-4 md:grid-cols-4">

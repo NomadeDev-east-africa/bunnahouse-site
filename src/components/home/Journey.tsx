@@ -2,7 +2,8 @@
 
 import { useRef, useSyncExternalStore } from "react";
 import * as m from "motion/react-m";
-import { useMotionValue, useReducedMotion, useScroll, useSpring, useTransform, type MotionValue } from "motion/react";
+import { useMotionValue, useScroll, useSpring, useTransform, type MotionValue } from "motion/react";
+import { useReducedMotion } from "@/lib/reduced-motion";
 import { SplitTitle } from "@/components/motion/primitives";
 import { distance } from "@/lib/motion";
 

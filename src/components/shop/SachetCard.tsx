@@ -3,7 +3,8 @@
 import { ViewTransition } from "react";
 import Link from "next/link";
 import * as m from "motion/react-m";
-import { useMotionValue, useReducedMotion, useSpring, useTransform } from "motion/react";
+import { useMotionValue, useSpring, useTransform } from "motion/react";
+import { useReducedMotion } from "@/lib/reduced-motion";
 import { distance, duration, ease, stagger, viewportOnce } from "@/lib/motion";
 import { formatPrice, type Product } from "@/lib/catalog";
 import { whatsappLink } from "@/lib/site";

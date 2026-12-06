@@ -5,12 +5,12 @@ import Image from "next/image";
 import Link from "next/link";
 import * as m from "motion/react-m";
 import {
-  useReducedMotion,
   useScroll,
   useSpring,
   useTransform,
   type MotionValue,
 } from "motion/react";
+import { useReducedMotion } from "@/lib/reduced-motion";
 
 /**
  * Pattern 11 — « Le rendez-vous » (signature de la page d'accueil).

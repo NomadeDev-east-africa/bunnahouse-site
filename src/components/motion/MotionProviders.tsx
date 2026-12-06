@@ -1,6 +1,7 @@
 "use client";
 
-import { LazyMotion, MotionConfig, domMax, useReducedMotion } from "motion/react";
+import { LazyMotion, MotionConfig, domMax } from "motion/react";
+import { useReducedMotion } from "@/lib/reduced-motion";
 import { ReactLenis } from "lenis/react";
 import { lenisOptions } from "@/lib/motion";
 
@@ -9,7 +10,7 @@ export function MotionProviders({ children }: { children: React.ReactNode }) {
 
   const content = (
     <LazyMotion features={domMax} strict>
-      <MotionConfig reducedMotion="user">{children}</MotionConfig>
+      <MotionConfig reducedMotion={reduce ? "always" : "never"}>{children}</MotionConfig>
     </LazyMotion>
   );
 
